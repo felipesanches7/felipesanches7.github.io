@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4 receitas de iogurte — Dr. Felipe Sanches</title>
+<meta name="description" content="Quatro combinações de iogurte, cada uma para um problema diferente: sono, cansaço, fissura por doce e dor no corpo. Ingredientes e preparo.">
+<style>
+  :root{
+    /* mesma paleta da landing e da receita do leite dourado */
+    --clay:#c2410c; --clay-hover:#a8380a;
+    --ink:#22201e; --ink-soft:#3d3936; --muted:#7d746c;
+    --white:#ffffff; --sand:#f4efe9; --sand-deep:#ece5dc;
+    --hair:rgba(34,32,30,.10);
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--sand);color:var(--ink);line-height:1.62;-webkit-font-smoothing:antialiased;padding:0 20px}
+  .wrap{max-width:760px;margin:0 auto;padding:56px 0 40px}
+
+  .card{background:var(--white);border-radius:22px;padding:44px 40px 40px;box-shadow:0 18px 48px -24px rgba(34,32,30,.22),0 2px 8px rgba(34,32,30,.04);border:1px solid rgba(255,255,255,.9);text-align:center}
+
+  .tag{display:inline-block;color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:0 0 4px;margin-bottom:20px;border-bottom:1px solid var(--hair)}
+
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(1.75rem,4.4vw,2.4rem);line-height:1.2;letter-spacing:-.02em;color:var(--ink)}
+  h1 em{font-style:italic}
+  .sub{color:var(--muted);font-size:1.02rem;margin:16px auto 0;max-width:560px;line-height:1.6}
+
+  .meta{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:26px 0 0;font-size:.83rem;color:var(--muted)}
+  .meta .dot{width:3px;height:3px;border-radius:50%;background:var(--muted);opacity:.6;align-self:center}
+
+  hr{border:none;border-top:1px solid var(--hair);margin:34px 0}
+
+  .body{text-align:left}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.25rem,3vw,1.5rem);line-height:1.25;letter-spacing:-.012em;margin-bottom:16px;color:var(--ink)}
+  h3{font-size:1.02rem;font-weight:700;color:var(--ink);margin-bottom:8px}
+  p{color:var(--ink-soft)}
+
+  /* índice das 4 receitas */
+  .indice{list-style:none;display:grid;gap:8px;margin-top:4px}
+  .indice a{display:flex;align-items:center;gap:12px;text-decoration:none;background:var(--sand);border-radius:12px;padding:13px 16px;color:var(--ink);font-size:.95rem;transition:background .15s ease}
+  .indice a:hover{background:var(--sand-deep)}
+  .indice .n{font-family:var(--serif);font-weight:600;font-size:1rem;color:var(--muted);min-width:16px}
+
+  /* bloco de cada receita */
+  .receita{border-top:1px solid var(--hair);margin-top:38px;padding-top:34px}
+  .receita .cab{display:flex;align-items:flex-start;gap:14px;margin-bottom:6px}
+  .receita .num{flex-shrink:0;width:34px;height:34px;border-radius:50%;background:var(--sand);color:var(--ink);font-family:var(--serif);font-weight:600;font-size:1.05rem;display:flex;align-items:center;justify-content:center;margin-top:2px}
+  .receita h2{margin-bottom:2px}
+  .alvo{font-size:.74rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--clay);margin-bottom:10px}
+  .mecanismo{font-size:.96rem;color:var(--ink-soft);margin-bottom:20px;line-height:1.6}
+
+  .ing{list-style:none;padding:0;margin-bottom:22px}
+  .ing li{padding:11px 0 11px 26px;border-bottom:1px solid rgba(34,32,30,.07);position:relative;font-size:.98rem;color:var(--ink-soft);line-height:1.55}
+  .ing li:before{content:"";position:absolute;left:4px;top:20px;width:5px;height:5px;border-radius:50%;background:var(--clay);opacity:.85}
+  .ing li:last-child{border:none}
+  .ing li strong{color:var(--ink);font-weight:700}
+
+  .passo{background:var(--sand);border-radius:12px;padding:15px 18px;margin-bottom:8px;display:flex;gap:13px;align-items:flex-start}
+  .passo .pn{flex-shrink:0;width:24px;height:24px;border-radius:50%;background:var(--white);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.78rem}
+  .passo div:last-child{font-size:.95rem;color:var(--ink-soft);line-height:1.55}
+  .passo strong{color:var(--ink);font-weight:700}
+
+  .porque{background:var(--sand);border-left:3px solid var(--clay);border-radius:0 12px 12px 0;padding:16px 20px;margin-top:16px;font-size:.93rem;color:var(--ink-soft);line-height:1.6}
+  .porque strong{color:var(--ink);font-weight:700}
+
+  .base{background:var(--sand-deep);border-radius:14px;padding:22px 24px;margin-top:4px}
+  .base p{font-size:.96rem;margin-bottom:10px}
+  .base p:last-child{margin-bottom:0}
+  .base strong{color:var(--ink);font-weight:700}
+
+  .nota{font-size:.86rem;color:var(--muted);margin-top:26px;line-height:1.6;padding-top:18px;border-top:1px solid var(--hair)}
+
+  .cta{margin-top:34px;padding-top:34px;border-top:1px solid var(--hair);text-align:center}
+  .cta p{color:var(--ink-soft);font-size:1rem;line-height:1.62;max-width:520px;margin:0 auto 22px}
+  .cta p strong{color:var(--ink);font-weight:700}
+  .btn{display:inline-block;background:var(--clay);color:#fff;font-weight:700;font-size:.97rem;letter-spacing:.005em;padding:18px 38px;border:none;border-radius:999px;cursor:pointer;text-decoration:none;box-shadow:0 8px 22px -10px rgba(194,65,12,.55),0 2px 6px rgba(34,32,30,.07);transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+  .btn:hover{background:var(--clay-hover);transform:translateY(-1px);box-shadow:0 12px 26px -10px rgba(194,65,12,.60),0 3px 8px rgba(34,32,30,.09)}
+  .btn:active{transform:translateY(0)}
+
+  .foot{text-align:center;color:var(--muted);font-size:.8rem;padding:26px 0 0;line-height:1.7}
+  .foot a{color:var(--ink-soft);text-decoration:none;border-bottom:1px solid var(--hair)}
+  .foot a:hover{color:var(--clay);border-color:var(--clay)}
+
+  @media(max-width:560px){
+    body{padding:0 14px}
+    .wrap{padding:30px 0 28px}
+    .card{padding:32px 22px 30px;border-radius:18px}
+    .sub{font-size:.97rem}
+    .receita .cab{gap:11px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+  <span class="tag">Receitas</span>
+  <h1>4 iogurtes para <em>4 problemas diferentes</em></h1>
+  <p class="sub">Cada combinação age num ponto: sono, cansaço, vontade de doce e dor no corpo. Provavelmente você já tem quase todos os ingredientes em casa.</p>
+  <div class="meta">
+    <span>5 minutos cada</span>
+    <span class="dot"></span>
+    <span>1 porção</span>
+    <span class="dot"></span>
+    <span>Fácil</span>
+  </div>
+
+  <hr>
+
+  <div class="body">
+  <h2>Escolha a sua</h2>
+  <ul class="indice">
+    <li><a href="#sono"><span class="n">1</span><span>Para dormir melhor</span></a></li>
+    <li><a href="#cansaco"><span class="n">2</span><span>Para o cansaço que o exame não explica</span></a></li>
+    <li><a href="#doce"><span class="n">3</span><span>Para a vontade de doce das três da tarde</span></a></li>
+    <li><a href="#dor"><span class="n">4</span><span>Para o corpo dolorido ao acordar</span></a></li>
+  </ul>
+
+  <div class="base">
+    <p><strong>O iogurte é o mesmo nas quatro:</strong> natural ou grego, sem açúcar. Ele entra como base porque a proteína e os probióticos ajudam o corpo a aproveitar melhor esses nutrientes.</p>
+    <p>Todos vão prontos, sem cozinhar. Só misturar.</p>
+  </div>
+
+  <!-- 1 · SONO -->
+  <div class="receita" id="sono">
+    <div class="cab">
+      <div class="num">1</div>
+      <div>
+        <div class="alvo">Para o sono</div>
+        <h2>Iogurte com kiwi, amêndoa e chia</h2>
+      </div>
+    </div>
+    <p class="mecanismo">A amêndoa entrega magnésio, a chia segura o efeito pela noite e o kiwi completa. A ideia é dormir fundo e acordar sem aquele peso.</p>
+
+    <ul class="ing">
+      <li><strong>1 pote</strong> de iogurte natural (170 g)</li>
+      <li><strong>1 kiwi</strong> maduro, picado</li>
+      <li><strong>1 colher (sopa)</strong> de amêndoa laminada</li>
+      <li><strong>1 colher (chá)</strong> de chia</li>
+    </ul>
+
+    <div class="passo"><div class="pn">1</div><div>Misture a chia no iogurte e deixe <strong>10 minutos</strong> para ela hidratar.</div></div>
+    <div class="passo"><div class="pn">2</div><div>Junte o kiwi e a amêndoa. Mexa.</div></div>
+    <div class="passo"><div class="pn">3</div><div>Coma como última coisa da noite, <strong>1 a 2 horas antes de deitar</strong>.</div></div>
+
+    <div class="porque"><strong>Se quiser turbinar:</strong> a amêndoa pode ir inteira, mas laminada ou picada rende mais na colherada.</div>
+  </div>
+
+  <!-- 2 · CANSAÇO -->
+  <div class="receita" id="cansaco">
+    <div class="cab">
+      <div class="num">2</div>
+      <div>
+        <div class="alvo">Para o cansaço</div>
+        <h2>Iogurte com cacau, semente de abóbora e castanha-do-pará</h2>
+      </div>
+    </div>
+    <p class="mecanismo">Cansaço que não passa, exame normal e ninguém explica. A castanha-do-pará entrega selênio, o mineral que a tireoide usa para transformar o hormônio na forma ativa; a semente de abóbora traz magnésio e zinco, que sustentam essa conversão.</p>
+
+    <ul class="ing">
+      <li><strong>1 pote</strong> de iogurte natural (170 g)</li>
+      <li><strong>1 colher (sopa)</strong> de cacau em pó 100%, sem açúcar</li>
+      <li><strong>1 colher (sopa)</strong> de semente de abóbora</li>
+      <li><strong>1 castanha-do-pará</strong> ralada</li>
+    </ul>
+
+    <div class="passo"><div class="pn">1</div><div>Misture o cacau no iogurte até ficar uniforme.</div></div>
+    <div class="passo"><div class="pn">2</div><div>Junte a semente de abóbora e a castanha ralada por cima.</div></div>
+    <div class="passo"><div class="pn">3</div><div>Sirva na hora — a semente perde a crocância se ficar de molho.</div></div>
+
+    <div class="porque"><strong>Atenção:</strong> castanha-do-pará é <strong>uma ou duas por dia</strong>, não mais. Ela concentra muito selênio, e o excesso faz o contrário do que se quer.</div>
+  </div>
+
+  <!-- 3 · DOCE -->
+  <div class="receita" id="doce">
+    <div class="cab">
+      <div class="num">3</div>
+      <div>
+        <div class="alvo">Para a vontade de doce</div>
+        <h2>Iogurte com maçã, aveia e canela</h2>
+      </div>
+    </div>
+    <p class="mecanismo">Três da tarde, a geladeira abre sem fome e entra doce. Depois a barriga incha. A pectina da maçã, a fibra da aveia e a canela seguram a glicose juntas — e isso afrouxa a fissura.</p>
+
+    <ul class="ing">
+      <li><strong>1 pote</strong> de iogurte natural (170 g)</li>
+      <li><strong>1 maçã</strong> com casca, picada em cubos pequenos</li>
+      <li><strong>2 colheres (sopa)</strong> de aveia em flocos</li>
+      <li><strong>½ colher (chá)</strong> de canela em pó</li>
+    </ul>
+
+    <div class="passo"><div class="pn">1</div><div>Misture a aveia no iogurte e deixe <strong>5 minutos</strong> para amolecer.</div></div>
+    <div class="passo"><div class="pn">2</div><div>Junte a maçã e a canela. Mexa bem.</div></div>
+    <div class="passo"><div class="pn">3</div><div>Coma <strong>no meio da tarde</strong>, antes de a vontade aparecer. É aí que ele trabalha.</div></div>
+
+    <div class="porque"><strong>Por que funciona:</strong> a maçã com casca é o ponto-chave — é nela que está a maior parte da pectina.</div>
+  </div>
+
+  <!-- 4 · DOR -->
+  <div class="receita" id="dor">
+    <div class="cab">
+      <div class="num">4</div>
+      <div>
+        <div class="alvo">Para a dor no corpo</div>
+        <h2>Iogurte com gengibre, cúrcuma, pimenta e mel</h2>
+      </div>
+    </div>
+    <p class="mecanismo">Essa não é sobre fome. É a dor que você acorda sentindo: joelho hoje, ombro amanhã, corpo todo dolorido sem motivo aparente. A cúrcuma acalma a inflamação e a pimenta aumenta o quanto o corpo absorve dela.</p>
+
+    <ul class="ing">
+      <li><strong>1 pote</strong> de iogurte natural (170 g)</li>
+      <li><strong>½ colher (chá)</strong> de cúrcuma em pó</li>
+      <li><strong>¼ colher (chá)</strong> de gengibre em pó (ou 1 cm fresco ralado)</li>
+      <li><strong>1 pitada</strong> de pimenta-do-reino</li>
+      <li><strong>1 colher (chá)</strong> de mel</li>
+    </ul>
+
+    <div class="passo"><div class="pn">1</div><div>Misture a cúrcuma, o gengibre e a pimenta no iogurte.</div></div>
+    <div class="passo"><div class="pn">2</div><div>Adoce com o mel e mexa até a cor ficar uniforme.</div></div>
+    <div class="passo"><div class="pn">3</div><div>Se usar gengibre fresco, rale bem fino para não ficar pedaço.</div></div>
+
+    <div class="porque"><strong>A pimenta não é enfeite:</strong> é ela que aumenta a absorção da cúrcuma. Sem ela, boa parte se perde.</div>
+  </div>
+
+  <p class="nota">As quantidades acima são a medida da casa — ajuste ao seu gosto. O que muda o resultado é manter o iogurte <strong>sem açúcar</strong> e a combinação certa de ingredientes.</p>
+  </div>
+
+  <div class="cta">
+    <p>Essas receitas ajudam, mas não descobrem o que está travando o seu corpo.</p>
+    <p><strong>Faça o diagnóstico gratuito em 2 minutos</strong> e veja o que está acontecendo com o seu metabolismo — e <strong>ganhe um guia de suplementação</strong> como presente.</p>
+    <a class="btn" href="https://felipesanches7.github.io/">FAZER O DIAGNÓSTICO GRATUITO</a>
+  </div>
+</div>
+
+<div class="foot">
+  <a href="https://felipesanches7.github.io/">Dr. Felipe Sanches</a> · Nutrologia · Campo Grande
+</div>
+</div>
+</body>
+</html>
